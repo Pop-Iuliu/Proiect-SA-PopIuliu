@@ -1,245 +1,433 @@
 
 === BubbleSort ===
-[ PERFORMANTA ] BubbleSort | Aleatoriu | 10 iteratii x 5000 elemente: 168.397400 ms
-[ PERFORMANTA ] BubbleSort | AproapeSortat | 10 iteratii x 5000 elemente: 50.490200 ms
-[ PERFORMANTA ] BubbleSort | InversSortat | 10 iteratii x 5000 elemente: 166.158600 ms
-[ PERFORMANTA ] BubbleSort | MulteDuplicate | 10 iteratii x 5000 elemente: 152.437100 ms
-[ PERFORMANTA ] BubbleSort | Sortat | 10 iteratii x 5000 elemente: 50.802600 ms
-[ PERFORMANTA ] BubbleSort | Identic | 10 iteratii x 5000 elemente: 50.424500 ms
-
-=== InsertionSort ===
-[ PERFORMANTA ] InsertionSort | Aleatoriu | 10 iteratii x 5000 elemente: 35.189400 ms
-[ PERFORMANTA ] InsertionSort | AproapeSortat | 10 iteratii x 5000 elemente: 0.037800 ms
-[ PERFORMANTA ] InsertionSort | InversSortat | 10 iteratii x 5000 elemente: 70.211400 ms
-[ PERFORMANTA ] InsertionSort | MulteDuplicate | 10 iteratii x 5000 elemente: 28.177900 ms
-[ PERFORMANTA ] InsertionSort | Sortat | 10 iteratii x 5000 elemente: 0.030700 ms
-[ PERFORMANTA ] InsertionSort | Identic | 10 iteratii x 5000 elemente: 0.031700 ms
-
-=== SelectionSort ===
-[ PERFORMANTA ] SelectionSort | Aleatoriu | 10 iteratii x 5000 elemente: 46.906000 ms
-[ PERFORMANTA ] SelectionSort | AproapeSortat | 10 iteratii x 5000 elemente: 45.960200 ms
-[ PERFORMANTA ] SelectionSort | InversSortat | 10 iteratii x 5000 elemente: 53.723100 ms
-[ PERFORMANTA ] SelectionSort | MulteDuplicate | 10 iteratii x 5000 elemente: 46.074700 ms
-[ PERFORMANTA ] SelectionSort | Sortat | 10 iteratii x 5000 elemente: 45.957500 ms
-[ PERFORMANTA ] SelectionSort | Identic | 10 iteratii x 5000 elemente: 45.895700 ms
-
-=== ShellSort ===
-[ PERFORMANTA ] ShellSort | Aleatoriu | 100 iteratii x 10000 elemente: 2.890340 ms
-[ PERFORMANTA ] ShellSort | AproapeSortat | 100 iteratii x 10000 elemente: 0.484470 ms
-[ PERFORMANTA ] ShellSort | InversSortat | 100 iteratii x 10000 elemente: 0.983200 ms
-[ PERFORMANTA ] ShellSort | MulteDuplicate | 100 iteratii x 10000 elemente: 1.046600 ms
-[ PERFORMANTA ] ShellSort | Sortat | 100 iteratii x 10000 elemente: 0.456490 ms
-[ PERFORMANTA ] ShellSort | Identic | 100 iteratii x 10000 elemente: 0.456640 ms
-
-=== MergeSort ===
-[ PERFORMANTA ] MergeSort | Aleatoriu | 100 iteratii x 10000 elemente: 5.197320 ms
-[ PERFORMANTA ] MergeSort | AproapeSortat | 100 iteratii x 10000 elemente: 3.842450 ms
-[ PERFORMANTA ] MergeSort | InversSortat | 100 iteratii x 10000 elemente: 4.105130 ms
-[ PERFORMANTA ] MergeSort | MulteDuplicate | 100 iteratii x 10000 elemente: 4.399100 ms
-[ PERFORMANTA ] MergeSort | Sortat | 100 iteratii x 10000 elemente: 3.946770 ms
-[ PERFORMANTA ] MergeSort | Identic | 100 iteratii x 10000 elemente: 3.844060 ms
-
-=== QuickSort ===
-[ PERFORMANTA ] QuickSort | Aleatoriu | 100 iteratii x 10000 elemente: 2.227770 ms
-[ PERFORMANTA ] QuickSort | AproapeSortat | 100 iteratii x 10000 elemente: 387.294700 ms
-[ PERFORMANTA ] QuickSort | InversSortat | 100 iteratii x 10000 elemente: 276.543480 ms
-[ PERFORMANTA ] QuickSort | MulteDuplicate | 100 iteratii x 10000 elemente: 24.270450 ms
-[ PERFORMANTA ] QuickSort | Sortat | 100 iteratii x 10000 elemente: 408.952370 ms
-[ PERFORMANTA ] QuickSort | Identic | 100 iteratii x 10000 elemente: 116.229840 ms
-
-=== QuickSortLasVegas ===
-[ PERFORMANTA ] QuickSortLasVegas | Aleatoriu | 100 iteratii x 10000 elemente: 2.517720 ms
-[ PERFORMANTA ] QuickSortLasVegas | AproapeSortat | 100 iteratii x 10000 elemente: 1.731040 ms
-[ PERFORMANTA ] QuickSortLasVegas | InversSortat | 100 iteratii x 10000 elemente: 1.770990 ms
-[ PERFORMANTA ] QuickSortLasVegas | MulteDuplicate | 100 iteratii x 10000 elemente: 24.719790 ms
-[ PERFORMANTA ] QuickSortLasVegas | Sortat | 100 iteratii x 10000 elemente: 1.796040 ms
-[ PERFORMANTA ] QuickSortLasVegas | Identic | 100 iteratii x 10000 elemente: 118.608650 ms
-
-=== HeapSort ===
-[ PERFORMANTA ] HeapSort | Aleatoriu | 100 iteratii x 10000 elemente: 4.104170 ms
-[ PERFORMANTA ] HeapSort | AproapeSortat | 100 iteratii x 10000 elemente: 3.662660 ms
-[ PERFORMANTA ] HeapSort | InversSortat | 100 iteratii x 10000 elemente: 3.450710 ms
-[ PERFORMANTA ] HeapSort | MulteDuplicate | 100 iteratii x 10000 elemente: 2.976830 ms
-[ PERFORMANTA ] HeapSort | Sortat | 100 iteratii x 10000 elemente: 3.617710 ms
-[ PERFORMANTA ] HeapSort | Identic | 100 iteratii x 10000 elemente: 0.261720 ms
-
-=== IntroSort ===
-[ PERFORMANTA ] IntroSort | Aleatoriu | 100 iteratii x 10000 elemente: 2.717080 ms
-[ PERFORMANTA ] IntroSort | AproapeSortat | 100 iteratii x 10000 elemente: 1.284390 ms
-[ PERFORMANTA ] IntroSort | InversSortat | 100 iteratii x 10000 elemente: 1.229020 ms
-[ PERFORMANTA ] IntroSort | MulteDuplicate | 100 iteratii x 10000 elemente: 1.951180 ms
-[ PERFORMANTA ] IntroSort | Sortat | 100 iteratii x 10000 elemente: 1.278010 ms
-[ PERFORMANTA ] IntroSort | Identic | 100 iteratii x 10000 elemente: 2.018430 ms
-
-=== CountingSort ===
-[ PERFORMANTA ] CountingSort | Aleatoriu | 100 iteratii x 10000 elemente: 5.959350 ms
-[ PERFORMANTA ] CountingSort | AproapeSortat | 100 iteratii x 10000 elemente: 5.443120 ms
-[ PERFORMANTA ] CountingSort | InversSortat | 100 iteratii x 10000 elemente: 5.453360 ms
-[ PERFORMANTA ] CountingSort | MulteDuplicate | 100 iteratii x 10000 elemente: 1.070600 ms
-[ PERFORMANTA ] CountingSort | Sortat | 100 iteratii x 10000 elemente: 5.459680 ms
-[ PERFORMANTA ] CountingSort | Identic | 100 iteratii x 10000 elemente: 0.624270 ms
-
-=== RadixSort ===
-[ PERFORMANTA ] RadixSort | Aleatoriu | 100 iteratii x 10000 elemente: 1.261500 ms
-[ PERFORMANTA ] RadixSort | AproapeSortat | 100 iteratii x 10000 elemente: 1.277510 ms
-[ PERFORMANTA ] RadixSort | InversSortat | 100 iteratii x 10000 elemente: 1.285040 ms
-[ PERFORMANTA ] RadixSort | MulteDuplicate | 100 iteratii x 10000 elemente: 0.356760 ms
-[ PERFORMANTA ] RadixSort | Sortat | 100 iteratii x 10000 elemente: 1.256450 ms
-[ PERFORMANTA ] RadixSort | Identic | 100 iteratii x 10000 elemente: 0.602030 ms
-
-=== BubbleSort ===
-[ PERFORMANTA ] BubbleSort | Aleatoriu | 10 iteratii x 5000 elemente: 243.765900 ms
-[ PERFORMANTA ] BubbleSort | AproapeSortat | 10 iteratii x 5000 elemente: 59.000800 ms
-[ PERFORMANTA ] BubbleSort | InversSortat | 10 iteratii x 5000 elemente: 167.638400 ms
-[ PERFORMANTA ] BubbleSort | MulteDuplicate | 10 iteratii x 5000 elemente: 159.749700 ms
-[ PERFORMANTA ] BubbleSort | Sortat | 10 iteratii x 5000 elemente: 52.303700 ms
-[ PERFORMANTA ] BubbleSort | Identic | 10 iteratii x 5000 elemente: 51.412500 ms
-
-=== InsertionSort ===
-[ PERFORMANTA ] InsertionSort | Aleatoriu | 10 iteratii x 5000 elemente: 36.776800 ms
-[ PERFORMANTA ] InsertionSort | AproapeSortat | 10 iteratii x 5000 elemente: 0.055300 ms
-[ PERFORMANTA ] InsertionSort | InversSortat | 10 iteratii x 5000 elemente: 79.019100 ms
-[ PERFORMANTA ] InsertionSort | MulteDuplicate | 10 iteratii x 5000 elemente: 29.034400 ms
-[ PERFORMANTA ] InsertionSort | Sortat | 10 iteratii x 5000 elemente: 0.035400 ms
-[ PERFORMANTA ] InsertionSort | Identic | 10 iteratii x 5000 elemente: 0.037800 ms
-
-=== SelectionSort ===
-[ PERFORMANTA ] SelectionSort | Aleatoriu | 10 iteratii x 5000 elemente: 50.296700 ms
-[ PERFORMANTA ] SelectionSort | AproapeSortat | 10 iteratii x 5000 elemente: 47.991300 ms
-[ PERFORMANTA ] SelectionSort | InversSortat | 10 iteratii x 5000 elemente: 57.335000 ms
-[ PERFORMANTA ] SelectionSort | MulteDuplicate | 10 iteratii x 5000 elemente: 46.487700 ms
-[ PERFORMANTA ] SelectionSort | Sortat | 10 iteratii x 5000 elemente: 46.086200 ms
-[ PERFORMANTA ] SelectionSort | Identic | 10 iteratii x 5000 elemente: 46.113900 ms
-
-=== ShellSort ===
-[ PERFORMANTA ] ShellSort | Aleatoriu | 100 iteratii x 10000 elemente: 2.929090 ms
-[ PERFORMANTA ] ShellSort | AproapeSortat | 100 iteratii x 10000 elemente: 0.477080 ms
-[ PERFORMANTA ] ShellSort | InversSortat | 100 iteratii x 10000 elemente: 1.077680 ms
-[ PERFORMANTA ] ShellSort | MulteDuplicate | 100 iteratii x 10000 elemente: 1.031780 ms
-[ PERFORMANTA ] ShellSort | Sortat | 100 iteratii x 10000 elemente: 0.456990 ms
-[ PERFORMANTA ] ShellSort | Identic | 100 iteratii x 10000 elemente: 0.466750 ms
-
-=== MergeSort ===
-[ PERFORMANTA ] MergeSort | Aleatoriu | 100 iteratii x 10000 elemente: 5.209630 ms
-[ PERFORMANTA ] MergeSort | AproapeSortat | 100 iteratii x 10000 elemente: 3.900100 ms
-[ PERFORMANTA ] MergeSort | InversSortat | 100 iteratii x 10000 elemente: 3.999070 ms
-[ PERFORMANTA ] MergeSort | MulteDuplicate | 100 iteratii x 10000 elemente: 4.410370 ms
-[ PERFORMANTA ] MergeSort | Sortat | 100 iteratii x 10000 elemente: 3.901920 ms
-[ PERFORMANTA ] MergeSort | Identic | 100 iteratii x 10000 elemente: 3.815000 ms
-
-=== QuickSort ===
-[ PERFORMANTA ] QuickSort | Aleatoriu | 100 iteratii x 10000 elemente: 2.230150 ms
-
-=== BubbleSort ===
-[ PERFORMANTA ] BubbleSort | Aleatoriu | 10 iteratii x 5000 elemente: 170.062000 ms
-[ PERFORMANTA ] BubbleSort | AproapeSortat | 10 iteratii x 5000 elemente: 50.933300 ms
-[ PERFORMANTA ] BubbleSort | InversSortat | 10 iteratii x 5000 elemente: 169.753100 ms
-[ PERFORMANTA ] BubbleSort | MulteDuplicate | 10 iteratii x 5000 elemente: 156.633400 ms
-[ PERFORMANTA ] BubbleSort | Sortat | 10 iteratii x 5000 elemente: 52.505700 ms
-[ PERFORMANTA ] BubbleSort | Identic | 10 iteratii x 5000 elemente: 53.821200 ms
-
-=== InsertionSort ===
-[ PERFORMANTA ] InsertionSort | Aleatoriu | 10 iteratii x 5000 elemente: 35.809000 ms
-[ PERFORMANTA ] InsertionSort | AproapeSortat | 10 iteratii x 5000 elemente: 0.042500 ms
-[ PERFORMANTA ] InsertionSort | InversSortat | 10 iteratii x 5000 elemente: 75.233500 ms
-[ PERFORMANTA ] InsertionSort | MulteDuplicate | 10 iteratii x 5000 elemente: 32.651600 ms
-[ PERFORMANTA ] InsertionSort | Sortat | 10 iteratii x 5000 elemente: 0.032700 ms
-[ PERFORMANTA ] InsertionSort | Identic | 10 iteratii x 5000 elemente: 0.034800 ms
-
-=== SelectionSort ===
-[ PERFORMANTA ] SelectionSort | Aleatoriu | 10 iteratii x 5000 elemente: 48.139700 ms
-[ PERFORMANTA ] SelectionSort | AproapeSortat | 10 iteratii x 5000 elemente: 46.879600 ms
-[ PERFORMANTA ] SelectionSort | InversSortat | 10 iteratii x 5000 elemente: 55.043700 ms
-[ PERFORMANTA ] SelectionSort | MulteDuplicate | 10 iteratii x 5000 elemente: 46.944900 ms
-[ PERFORMANTA ] SelectionSort | Sortat | 10 iteratii x 5000 elemente: 47.508500 ms
-[ PERFORMANTA ] SelectionSort | Identic | 10 iteratii x 5000 elemente: 46.937700 ms
-
-=== ShellSort ===
-[ PERFORMANTA ] ShellSort | Aleatoriu | 100 iteratii x 10000 elemente: 2.945790 ms
-[ PERFORMANTA ] ShellSort | AproapeSortat | 100 iteratii x 10000 elemente: 0.490390 ms
-[ PERFORMANTA ] ShellSort | InversSortat | 100 iteratii x 10000 elemente: 1.084260 ms
-[ PERFORMANTA ] ShellSort | MulteDuplicate | 100 iteratii x 10000 elemente: 1.098670 ms
-[ PERFORMANTA ] ShellSort | Sortat | 100 iteratii x 10000 elemente: 0.467390 ms
-[ PERFORMANTA ] ShellSort | Identic | 100 iteratii x 10000 elemente: 0.471530 ms
-
-=== MergeSort ===
-[ PERFORMANTA ] MergeSort | Aleatoriu | 100 iteratii x 10000 elemente: 5.361310 ms
-[ PERFORMANTA ] MergeSort | AproapeSortat | 100 iteratii x 10000 elemente: 3.987610 ms
-[ PERFORMANTA ] MergeSort | InversSortat | 100 iteratii x 10000 elemente: 4.218050 ms
-[ PERFORMANTA ] MergeSort | MulteDuplicate | 100 iteratii x 10000 elemente: 5.025110 ms
-[ PERFORMANTA ] MergeSort | Sortat | 100 iteratii x 10000 elemente: 4.005260 ms
-[ PERFORMANTA ] MergeSort | Identic | 100 iteratii x 10000 elemente: 3.980860 ms
-
-=== QuickSort ===
-[ PERFORMANTA ] QuickSort | Aleatoriu | 100 iteratii x 10000 elemente: 2.379330 ms
-[ PERFORMANTA ] QuickSort | AproapeSortat | 100 iteratii x 10000 elemente: 396.785500 ms
-[ PERFORMANTA ] QuickSort | InversSortat | 100 iteratii x 10000 elemente: 283.961900 ms
-[ PERFORMANTA ] QuickSort | MulteDuplicate | 100 iteratii x 10000 elemente: 24.909510 ms
-[ PERFORMANTA ] QuickSort | Sortat | 100 iteratii x 10000 elemente: 419.114170 ms
-[ PERFORMANTA ] QuickSort | Identic | 100 iteratii x 10000 elemente: 116.073790 ms
-
-=== QuickSortLasVegas ===
-[ PERFORMANTA ] QuickSortLasVegas | Aleatoriu | 100 iteratii x 10000 elemente: 2.550610 ms
-[ PERFORMANTA ] QuickSortLasVegas | AproapeSortat | 100 iteratii x 10000 elemente: 1.771630 ms
-[ PERFORMANTA ] QuickSortLasVegas | InversSortat | 100 iteratii x 10000 elemente: 1.947760 ms
-[ PERFORMANTA ] QuickSortLasVegas | MulteDuplicate | 100 iteratii x 10000 elemente: 25.756530 ms
-[ PERFORMANTA ] QuickSortLasVegas | Sortat | 100 iteratii x 10000 elemente: 1.728250 ms
-[ PERFORMANTA ] QuickSortLasVegas | Identic | 100 iteratii x 10000 elemente: 120.861410 ms
-
-=== HeapSort ===
-[ PERFORMANTA ] HeapSort | Aleatoriu | 100 iteratii x 10000 elemente: 4.127600 ms
-[ PERFORMANTA ] HeapSort | AproapeSortat | 100 iteratii x 10000 elemente: 3.729140 ms
-[ PERFORMANTA ] HeapSort | InversSortat | 100 iteratii x 10000 elemente: 3.534100 ms
-[ PERFORMANTA ] HeapSort | MulteDuplicate | 100 iteratii x 10000 elemente: 3.472540 ms
-[ PERFORMANTA ] HeapSort | Sortat | 100 iteratii x 10000 elemente: 3.691350 ms
-[ PERFORMANTA ] HeapSort | Identic | 100 iteratii x 10000 elemente: 0.272570 ms
-
-=== IntroSort ===
-[ PERFORMANTA ] IntroSort | Aleatoriu | 100 iteratii x 10000 elemente: 2.625110 ms
-[ PERFORMANTA ] IntroSort | AproapeSortat | 100 iteratii x 10000 elemente: 1.269690 ms
-[ PERFORMANTA ] IntroSort | InversSortat | 100 iteratii x 10000 elemente: 1.205490 ms
-[ PERFORMANTA ] IntroSort | MulteDuplicate | 100 iteratii x 10000 elemente: 1.919530 ms
-[ PERFORMANTA ] IntroSort | Sortat | 100 iteratii x 10000 elemente: 1.260280 ms
-[ PERFORMANTA ] IntroSort | Identic | 100 iteratii x 10000 elemente: 1.908310 ms
-
-=== CountingSort ===
-[ PERFORMANTA ] CountingSort | Aleatoriu | 100 iteratii x 10000 elemente: 6.099930 ms
-[ PERFORMANTA ] CountingSort | AproapeSortat | 100 iteratii x 10000 elemente: 5.538500 ms
-[ PERFORMANTA ] CountingSort | InversSortat | 100 iteratii x 10000 elemente: 5.425040 ms
-[ PERFORMANTA ] CountingSort | MulteDuplicate | 100 iteratii x 10000 elemente: 1.071220 ms
-[ PERFORMANTA ] CountingSort | Sortat | 100 iteratii x 10000 elemente: 5.499340 ms
-[ PERFORMANTA ] CountingSort | Identic | 100 iteratii x 10000 elemente: 0.620240 ms
-
-=== RadixSort ===
-[ PERFORMANTA ] RadixSort | Aleatoriu | 100 iteratii x 10000 elemente: 1.248220 ms
-[ PERFORMANTA ] RadixSort | AproapeSortat | 100 iteratii x 10000 elemente: 1.336610 ms
-[ PERFORMANTA ] RadixSort | InversSortat | 100 iteratii x 10000 elemente: 1.494130 ms
-[ PERFORMANTA ] RadixSort | MulteDuplicate | 100 iteratii x 10000 elemente: 0.354740 ms
-[ PERFORMANTA ] RadixSort | Sortat | 100 iteratii x 10000 elemente: 1.287420 ms
-[ PERFORMANTA ] RadixSort | Identic | 100 iteratii x 10000 elemente: 0.571620 ms
-
-=== BubbleSort ===
-[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000500 ms
+[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000000 ms
 [ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 10 elemente: 0.000000 ms
-[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 10 elemente: 0.001000 ms
-[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000800 ms
+[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000000 ms
 [ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 10 elemente: 0.000000 ms
 [ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 10 elemente: 0.000000 ms
-[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 100 elemente: 0.074330 ms
-[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 100 elemente: 0.016980 ms
-[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 100 elemente: 0.064770 ms
-[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.038000 ms
-[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 100 elemente: 0.012360 ms
-[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 100 elemente: 0.012380 ms
-[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 1000 elemente: 4.646670 ms
-[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 1000 elemente: 1.153110 ms
-[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 1000 elemente: 5.145870 ms
-[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 1000 elemente: 3.829390 ms
-[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 1000 elemente: 1.135890 ms
-[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 1000 elemente: 1.131960 ms
-[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 10000 elemente: 423.082550 ms
-[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 10000 elemente: 108.114520 ms
-[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 10000 elemente: 473.117390 ms
-[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 10000 elemente: 363.391700 ms
-[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 10000 elemente: 98.237270 ms
-[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 10000 elemente: 98.912960 ms
+[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 100 elemente: 0.005780 ms
+[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 100 elemente: 0.002040 ms
+[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 100 elemente: 0.002480 ms
+[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.004800 ms
+[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 100 elemente: 0.002000 ms
+[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 100 elemente: 0.002000 ms
+[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 1000 elemente: 0.294010 ms
+[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 1000 elemente: 0.203930 ms
+[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 1000 elemente: 0.256470 ms
+[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 1000 elemente: 0.266460 ms
+[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 1000 elemente: 0.201130 ms
+[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 1000 elemente: 0.199550 ms
+[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 10000 elemente: 26.307770 ms
+[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 10000 elemente: 19.766200 ms
+[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 10000 elemente: 24.873230 ms
+[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 10000 elemente: 28.842690 ms
+[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 10000 elemente: 23.115390 ms
+[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 10000 elemente: 25.254850 ms
+
+=== BubbleSort ===
+[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 100 elemente: 0.006120 ms
+[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 100 elemente: 0.002030 ms
+[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 100 elemente: 0.002960 ms
+[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.005580 ms
+[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 100 elemente: 0.002000 ms
+[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 100 elemente: 0.002000 ms
+[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 1000 elemente: 0.304190 ms
+[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 1000 elemente: 0.315870 ms
+[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 1000 elemente: 0.278590 ms
+[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 1000 elemente: 0.282480 ms
+[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 1000 elemente: 0.207660 ms
+[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 1000 elemente: 0.210920 ms
+[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 10000 elemente: 27.298360 ms
+[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 10000 elemente: 20.847830 ms
+[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 10000 elemente: 26.745170 ms
+[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 10000 elemente: 26.456180 ms
+[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 10000 elemente: 21.033240 ms
+[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 10000 elemente: 21.686920 ms
+[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 100000 elemente: > 200s
+[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 100000 elemente: 1932.473730 ms
+[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 100000 elemente: > 200s
+[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 100000 elemente: > 200s
+[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 100000 elemente: 1928.491500 ms
+[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 100000 elemente: 1930.053640 ms
+[ PERFORMANTA ] BubbleSort | Aleatoriu | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] BubbleSort | AproapeSortat | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] BubbleSort | InversSortat | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] BubbleSort | MulteDuplicate | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] BubbleSort | Sortat | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] BubbleSort | Identic | 100 iteratii x 1000000 elemente: > 200s
+
+=== InsertionSort ===
+[ PERFORMANTA ] InsertionSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] InsertionSort | AproapeSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] InsertionSort | InversSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] InsertionSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] InsertionSort | Sortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] InsertionSort | Identic | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] InsertionSort | Aleatoriu | 100 iteratii x 100 elemente: 0.001350 ms
+[ PERFORMANTA ] InsertionSort | AproapeSortat | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] InsertionSort | InversSortat | 100 iteratii x 100 elemente: 0.001310 ms
+[ PERFORMANTA ] InsertionSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.001010 ms
+[ PERFORMANTA ] InsertionSort | Sortat | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] InsertionSort | Identic | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] InsertionSort | Aleatoriu | 100 iteratii x 1000 elemente: 0.095310 ms
+[ PERFORMANTA ] InsertionSort | AproapeSortat | 100 iteratii x 1000 elemente: 0.000960 ms
+[ PERFORMANTA ] InsertionSort | InversSortat | 100 iteratii x 1000 elemente: 0.166990 ms
+[ PERFORMANTA ] InsertionSort | MulteDuplicate | 100 iteratii x 1000 elemente: 0.069450 ms
+[ PERFORMANTA ] InsertionSort | Sortat | 100 iteratii x 1000 elemente: 0.000000 ms
+[ PERFORMANTA ] InsertionSort | Identic | 100 iteratii x 1000 elemente: 0.000000 ms
+[ PERFORMANTA ] InsertionSort | Aleatoriu | 100 iteratii x 10000 elemente: 6.400210 ms
+[ PERFORMANTA ] InsertionSort | AproapeSortat | 100 iteratii x 10000 elemente: 0.012130 ms
+[ PERFORMANTA ] InsertionSort | InversSortat | 100 iteratii x 10000 elemente: 11.702150 ms
+[ PERFORMANTA ] InsertionSort | MulteDuplicate | 100 iteratii x 10000 elemente: 5.046140 ms
+[ PERFORMANTA ] InsertionSort | Sortat | 100 iteratii x 10000 elemente: 0.005580 ms
+[ PERFORMANTA ] InsertionSort | Identic | 100 iteratii x 10000 elemente: 0.006830 ms
+[ PERFORMANTA ] InsertionSort | Aleatoriu | 100 iteratii x 100000 elemente: 680.391260 ms
+[ PERFORMANTA ] InsertionSort | AproapeSortat | 100 iteratii x 100000 elemente: 0.069910 ms
+[ PERFORMANTA ] InsertionSort | InversSortat | 100 iteratii x 100000 elemente: 1342.251500 ms
+[ PERFORMANTA ] InsertionSort | MulteDuplicate | 100 iteratii x 100000 elemente: 537.327370 ms
+[ PERFORMANTA ] InsertionSort | Sortat | 100 iteratii x 100000 elemente: 0.057280 ms
+[ PERFORMANTA ] InsertionSort | Identic | 100 iteratii x 100000 elemente: 0.045940 ms
+[ PERFORMANTA ] InsertionSort | Aleatoriu | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] InsertionSort | AproapeSortat | 100 iteratii x 1000000 elemente: 0.585280 ms
+[ PERFORMANTA ] InsertionSort | InversSortat | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] InsertionSort | MulteDuplicate | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] InsertionSort | Sortat | 100 iteratii x 1000000 elemente: 0.574820 ms
+[ PERFORMANTA ] InsertionSort | Identic | 100 iteratii x 1000000 elemente: 0.574100 ms
+
+=== SelectionSort ===
+[ PERFORMANTA ] SelectionSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] SelectionSort | AproapeSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] SelectionSort | InversSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] SelectionSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] SelectionSort | Sortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] SelectionSort | Identic | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] SelectionSort | Aleatoriu | 100 iteratii x 100 elemente: 0.005180 ms
+[ PERFORMANTA ] SelectionSort | AproapeSortat | 100 iteratii x 100 elemente: 0.004020 ms
+[ PERFORMANTA ] SelectionSort | InversSortat | 100 iteratii x 100 elemente: 0.002440 ms
+[ PERFORMANTA ] SelectionSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.003590 ms
+[ PERFORMANTA ] SelectionSort | Sortat | 100 iteratii x 100 elemente: 0.002970 ms
+[ PERFORMANTA ] SelectionSort | Identic | 100 iteratii x 100 elemente: 0.002830 ms
+[ PERFORMANTA ] SelectionSort | Aleatoriu | 100 iteratii x 1000 elemente: 0.441400 ms
+[ PERFORMANTA ] SelectionSort | AproapeSortat | 100 iteratii x 1000 elemente: 0.328830 ms
+[ PERFORMANTA ] SelectionSort | InversSortat | 100 iteratii x 1000 elemente: 0.329220 ms
+[ PERFORMANTA ] SelectionSort | MulteDuplicate | 100 iteratii x 1000 elemente: 0.310000 ms
+[ PERFORMANTA ] SelectionSort | Sortat | 100 iteratii x 1000 elemente: 0.361250 ms
+[ PERFORMANTA ] SelectionSort | Identic | 100 iteratii x 1000 elemente: 0.367860 ms
+[ PERFORMANTA ] SelectionSort | Aleatoriu | 100 iteratii x 10000 elemente: 36.010120 ms
+[ PERFORMANTA ] SelectionSort | AproapeSortat | 100 iteratii x 10000 elemente: 36.340330 ms
+[ PERFORMANTA ] SelectionSort | InversSortat | 100 iteratii x 10000 elemente: 34.431470 ms
+[ PERFORMANTA ] SelectionSort | MulteDuplicate | 100 iteratii x 10000 elemente: 34.227800 ms
+[ PERFORMANTA ] SelectionSort | Sortat | 100 iteratii x 10000 elemente: 35.500740 ms
+[ PERFORMANTA ] SelectionSort | Identic | 100 iteratii x 10000 elemente: 35.978890 ms
+[ PERFORMANTA ] SelectionSort | Aleatoriu | 100 iteratii x 100000 elemente: > 200s
+[ PERFORMANTA ] SelectionSort | AproapeSortat | 100 iteratii x 100000 elemente: > 200s
+[ PERFORMANTA ] SelectionSort | InversSortat | 100 iteratii x 100000 elemente: > 200s
+[ PERFORMANTA ] SelectionSort | MulteDuplicate | 100 iteratii x 100000 elemente: > 200s
+[ PERFORMANTA ] SelectionSort | Sortat | 100 iteratii x 100000 elemente: > 200s
+[ PERFORMANTA ] SelectionSort | Identic | 100 iteratii x 100000 elemente: > 200s
+[ PERFORMANTA ] SelectionSort | Aleatoriu | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] SelectionSort | AproapeSortat | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] SelectionSort | InversSortat | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] SelectionSort | MulteDuplicate | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] SelectionSort | Sortat | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] SelectionSort | Identic | 100 iteratii x 1000000 elemente: > 200s
+
+=== ShellSort ===
+[ PERFORMANTA ] ShellSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] ShellSort | AproapeSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] ShellSort | InversSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] ShellSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] ShellSort | Sortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] ShellSort | Identic | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] ShellSort | Aleatoriu | 100 iteratii x 100 elemente: 0.001990 ms
+[ PERFORMANTA ] ShellSort | AproapeSortat | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] ShellSort | InversSortat | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] ShellSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.001010 ms
+[ PERFORMANTA ] ShellSort | Sortat | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] ShellSort | Identic | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] ShellSort | Aleatoriu | 100 iteratii x 1000 elemente: 0.034940 ms
+[ PERFORMANTA ] ShellSort | AproapeSortat | 100 iteratii x 1000 elemente: 0.004690 ms
+[ PERFORMANTA ] ShellSort | InversSortat | 100 iteratii x 1000 elemente: 0.007690 ms
+[ PERFORMANTA ] ShellSort | MulteDuplicate | 100 iteratii x 1000 elemente: 0.018290 ms
+[ PERFORMANTA ] ShellSort | Sortat | 100 iteratii x 1000 elemente: 0.004090 ms
+[ PERFORMANTA ] ShellSort | Identic | 100 iteratii x 1000 elemente: 0.005260 ms
+[ PERFORMANTA ] ShellSort | Aleatoriu | 100 iteratii x 10000 elemente: 0.509920 ms
+[ PERFORMANTA ] ShellSort | AproapeSortat | 100 iteratii x 10000 elemente: 0.056370 ms
+[ PERFORMANTA ] ShellSort | InversSortat | 100 iteratii x 10000 elemente: 0.089870 ms
+[ PERFORMANTA ] ShellSort | MulteDuplicate | 100 iteratii x 10000 elemente: 0.182560 ms
+[ PERFORMANTA ] ShellSort | Sortat | 100 iteratii x 10000 elemente: 0.054690 ms
+[ PERFORMANTA ] ShellSort | Identic | 100 iteratii x 10000 elemente: 0.050140 ms
+[ PERFORMANTA ] ShellSort | Aleatoriu | 100 iteratii x 100000 elemente: 6.714570 ms
+[ PERFORMANTA ] ShellSort | AproapeSortat | 100 iteratii x 100000 elemente: 0.742600 ms
+[ PERFORMANTA ] ShellSort | InversSortat | 100 iteratii x 100000 elemente: 1.152540 ms
+[ PERFORMANTA ] ShellSort | MulteDuplicate | 100 iteratii x 100000 elemente: 1.838730 ms
+[ PERFORMANTA ] ShellSort | Sortat | 100 iteratii x 100000 elemente: 0.684100 ms
+[ PERFORMANTA ] ShellSort | Identic | 100 iteratii x 100000 elemente: 0.634850 ms
+[ PERFORMANTA ] ShellSort | Aleatoriu | 100 iteratii x 1000000 elemente: 86.168590 ms
+[ PERFORMANTA ] ShellSort | AproapeSortat | 100 iteratii x 1000000 elemente: 8.390920 ms
+[ PERFORMANTA ] ShellSort | InversSortat | 100 iteratii x 1000000 elemente: 11.591890 ms
+[ PERFORMANTA ] ShellSort | MulteDuplicate | 100 iteratii x 1000000 elemente: 20.331090 ms
+[ PERFORMANTA ] ShellSort | Sortat | 100 iteratii x 1000000 elemente: 8.507280 ms
+[ PERFORMANTA ] ShellSort | Identic | 100 iteratii x 1000000 elemente: 8.247430 ms
+
+=== MergeSort ===
+[ PERFORMANTA ] MergeSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000130 ms
+[ PERFORMANTA ] MergeSort | AproapeSortat | 100 iteratii x 10 elemente: 0.000020 ms
+[ PERFORMANTA ] MergeSort | InversSortat | 100 iteratii x 10 elemente: 0.000030 ms
+[ PERFORMANTA ] MergeSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000100 ms
+[ PERFORMANTA ] MergeSort | Sortat | 100 iteratii x 10 elemente: 0.000020 ms
+[ PERFORMANTA ] MergeSort | Identic | 100 iteratii x 10 elemente: 0.000010 ms
+[ PERFORMANTA ] MergeSort | Aleatoriu | 100 iteratii x 100 elemente: 0.010250 ms
+[ PERFORMANTA ] MergeSort | AproapeSortat | 100 iteratii x 100 elemente: 0.005410 ms
+[ PERFORMANTA ] MergeSort | InversSortat | 100 iteratii x 100 elemente: 0.008830 ms
+[ PERFORMANTA ] MergeSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.011170 ms
+[ PERFORMANTA ] MergeSort | Sortat | 100 iteratii x 100 elemente: 0.009630 ms
+[ PERFORMANTA ] MergeSort | Identic | 100 iteratii x 100 elemente: 0.005490 ms
+[ PERFORMANTA ] MergeSort | Aleatoriu | 100 iteratii x 1000 elemente: 0.118560 ms
+[ PERFORMANTA ] MergeSort | AproapeSortat | 100 iteratii x 1000 elemente: 0.074820 ms
+[ PERFORMANTA ] MergeSort | InversSortat | 100 iteratii x 1000 elemente: 0.085300 ms
+[ PERFORMANTA ] MergeSort | MulteDuplicate | 100 iteratii x 1000 elemente: 0.087330 ms
+[ PERFORMANTA ] MergeSort | Sortat | 100 iteratii x 1000 elemente: 0.066160 ms
+[ PERFORMANTA ] MergeSort | Identic | 100 iteratii x 1000 elemente: 0.070800 ms
+[ PERFORMANTA ] MergeSort | Aleatoriu | 100 iteratii x 10000 elemente: 1.113130 ms
+[ PERFORMANTA ] MergeSort | AproapeSortat | 100 iteratii x 10000 elemente: 0.743900 ms
+[ PERFORMANTA ] MergeSort | InversSortat | 100 iteratii x 10000 elemente: 0.746390 ms
+[ PERFORMANTA ] MergeSort | MulteDuplicate | 100 iteratii x 10000 elemente: 0.891420 ms
+[ PERFORMANTA ] MergeSort | Sortat | 100 iteratii x 10000 elemente: 0.767060 ms
+[ PERFORMANTA ] MergeSort | Identic | 100 iteratii x 10000 elemente: 0.665520 ms
+[ PERFORMANTA ] MergeSort | Aleatoriu | 100 iteratii x 100000 elemente: 10.992110 ms
+[ PERFORMANTA ] MergeSort | AproapeSortat | 100 iteratii x 100000 elemente: 6.902090 ms
+[ PERFORMANTA ] MergeSort | InversSortat | 100 iteratii x 100000 elemente: 7.185890 ms
+[ PERFORMANTA ] MergeSort | MulteDuplicate | 100 iteratii x 100000 elemente: 8.172810 ms
+[ PERFORMANTA ] MergeSort | Sortat | 100 iteratii x 100000 elemente: 7.028290 ms
+[ PERFORMANTA ] MergeSort | Identic | 100 iteratii x 100000 elemente: 6.875320 ms
+[ PERFORMANTA ] MergeSort | Aleatoriu | 100 iteratii x 1000000 elemente: 118.513670 ms
+[ PERFORMANTA ] MergeSort | AproapeSortat | 100 iteratii x 1000000 elemente: 74.389710 ms
+[ PERFORMANTA ] MergeSort | InversSortat | 100 iteratii x 1000000 elemente: 76.989730 ms
+[ PERFORMANTA ] MergeSort | MulteDuplicate | 100 iteratii x 1000000 elemente: 90.344320 ms
+[ PERFORMANTA ] MergeSort | Sortat | 100 iteratii x 1000000 elemente: 75.205470 ms
+[ PERFORMANTA ] MergeSort | Identic | 100 iteratii x 1000000 elemente: 74.181690 ms
+
+=== QuickSort ===
+[ PERFORMANTA ] QuickSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] QuickSort | AproapeSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] QuickSort | InversSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] QuickSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] QuickSort | Sortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] QuickSort | Identic | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] QuickSort | Aleatoriu | 100 iteratii x 100 elemente: 0.001310 ms
+[ PERFORMANTA ] QuickSort | AproapeSortat | 100 iteratii x 100 elemente: 0.002150 ms
+[ PERFORMANTA ] QuickSort | InversSortat | 100 iteratii x 100 elemente: 0.002110 ms
+[ PERFORMANTA ] QuickSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.001010 ms
+[ PERFORMANTA ] QuickSort | Sortat | 100 iteratii x 100 elemente: 0.002330 ms
+[ PERFORMANTA ] QuickSort | Identic | 100 iteratii x 100 elemente: 0.002270 ms
+[ PERFORMANTA ] QuickSort | Aleatoriu | 100 iteratii x 1000 elemente: 0.024280 ms
+[ PERFORMANTA ] QuickSort | AproapeSortat | 100 iteratii x 1000 elemente: 0.325280 ms
+[ PERFORMANTA ] QuickSort | InversSortat | 100 iteratii x 1000 elemente: 0.294990 ms
+[ PERFORMANTA ] QuickSort | MulteDuplicate | 100 iteratii x 1000 elemente: 0.048460 ms
+[ PERFORMANTA ] QuickSort | Sortat | 100 iteratii x 1000 elemente: 0.274140 ms
+[ PERFORMANTA ] QuickSort | Identic | 100 iteratii x 1000 elemente: 0.202620 ms
+[ PERFORMANTA ] QuickSort | Aleatoriu | 100 iteratii x 10000 elemente: 0.357730 ms
+[ PERFORMANTA ] QuickSort | AproapeSortat | 100 iteratii x 10000 elemente: 20.396860 ms
+[ PERFORMANTA ] QuickSort | InversSortat | 100 iteratii x 10000 elemente: 22.457480 ms
+[ PERFORMANTA ] QuickSort | MulteDuplicate | 100 iteratii x 10000 elemente: 4.532040 ms
+[ PERFORMANTA ] QuickSort | Sortat | 100 iteratii x 10000 elemente: 20.496010 ms
+[ PERFORMANTA ] QuickSort | Identic | 100 iteratii x 10000 elemente: 21.906240 ms
+[ PERFORMANTA ] QuickSort | Aleatoriu | 100 iteratii x 100000 elemente: 4.050210 ms
+
+=== QuickSortLasVegas ===
+[ PERFORMANTA ] QuickSortLasVegas | Aleatoriu | 100 iteratii x 10 elemente: 0.000150 ms
+[ PERFORMANTA ] QuickSortLasVegas | AproapeSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] QuickSortLasVegas | InversSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] QuickSortLasVegas | MulteDuplicate | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] QuickSortLasVegas | Sortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] QuickSortLasVegas | Identic | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] QuickSortLasVegas | Aleatoriu | 100 iteratii x 100 elemente: 0.002290 ms
+[ PERFORMANTA ] QuickSortLasVegas | AproapeSortat | 100 iteratii x 100 elemente: 0.001140 ms
+[ PERFORMANTA ] QuickSortLasVegas | InversSortat | 100 iteratii x 100 elemente: 0.001330 ms
+[ PERFORMANTA ] QuickSortLasVegas | MulteDuplicate | 100 iteratii x 100 elemente: 0.001790 ms
+[ PERFORMANTA ] QuickSortLasVegas | Sortat | 100 iteratii x 100 elemente: 0.001130 ms
+[ PERFORMANTA ] QuickSortLasVegas | Identic | 100 iteratii x 100 elemente: 0.002500 ms
+[ PERFORMANTA ] QuickSortLasVegas | Aleatoriu | 100 iteratii x 1000 elemente: 0.031150 ms
+[ PERFORMANTA ] QuickSortLasVegas | AproapeSortat | 100 iteratii x 1000 elemente: 0.022850 ms
+[ PERFORMANTA ] QuickSortLasVegas | InversSortat | 100 iteratii x 1000 elemente: 0.020660 ms
+[ PERFORMANTA ] QuickSortLasVegas | MulteDuplicate | 100 iteratii x 1000 elemente: 0.065150 ms
+[ PERFORMANTA ] QuickSortLasVegas | Sortat | 100 iteratii x 1000 elemente: 0.017450 ms
+[ PERFORMANTA ] QuickSortLasVegas | Identic | 100 iteratii x 1000 elemente: 0.273560 ms
+[ PERFORMANTA ] QuickSortLasVegas | Aleatoriu | 100 iteratii x 10000 elemente: 0.401560 ms
+[ PERFORMANTA ] QuickSortLasVegas | AproapeSortat | 100 iteratii x 10000 elemente: 0.240090 ms
+[ PERFORMANTA ] QuickSortLasVegas | InversSortat | 100 iteratii x 10000 elemente: 0.224910 ms
+[ PERFORMANTA ] QuickSortLasVegas | MulteDuplicate | 100 iteratii x 10000 elemente: 4.639650 ms
+[ PERFORMANTA ] QuickSortLasVegas | Sortat | 100 iteratii x 10000 elemente: 0.207410 ms
+[ PERFORMANTA ] QuickSortLasVegas | Identic | 100 iteratii x 10000 elemente: 21.368970 ms
+[ PERFORMANTA ] QuickSortLasVegas | Aleatoriu | 100 iteratii x 100000 elemente: 4.680870 ms
+[ PERFORMANTA ] QuickSortLasVegas | AproapeSortat | 100 iteratii x 100000 elemente: 2.181190 ms
+[ PERFORMANTA ] QuickSortLasVegas | InversSortat | 100 iteratii x 100000 elemente: 2.251170 ms
+[ PERFORMANTA ] QuickSortLasVegas | MulteDuplicate | 100 iteratii x 100000 elemente: 453.744000 ms
+[ PERFORMANTA ] QuickSortLasVegas | Sortat | 100 iteratii x 100000 elemente: 2.269180 ms
+[ PERFORMANTA ] QuickSortLasVegas | Identic | 100 iteratii x 100000 elemente: > 200s
+[ PERFORMANTA ] QuickSortLasVegas | Aleatoriu | 100 iteratii x 1000000 elemente: 62.518210 ms
+[ PERFORMANTA ] QuickSortLasVegas | AproapeSortat | 100 iteratii x 1000000 elemente: 34.622150 ms
+[ PERFORMANTA ] QuickSortLasVegas | InversSortat | 100 iteratii x 1000000 elemente: 35.229200 ms
+[ PERFORMANTA ] QuickSortLasVegas | MulteDuplicate | 100 iteratii x 1000000 elemente: > 200s
+[ PERFORMANTA ] QuickSortLasVegas | Sortat | 100 iteratii x 1000000 elemente: 33.617640 ms
+[ PERFORMANTA ] QuickSortLasVegas | Identic | 100 iteratii x 1000000 elemente: > 200s
+
+=== HeapSort ===
+[ PERFORMANTA ] HeapSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] HeapSort | AproapeSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] HeapSort | InversSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] HeapSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] HeapSort | Sortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] HeapSort | Identic | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] HeapSort | Aleatoriu | 100 iteratii x 100 elemente: 0.002180 ms
+[ PERFORMANTA ] HeapSort | AproapeSortat | 100 iteratii x 100 elemente: 0.001520 ms
+[ PERFORMANTA ] HeapSort | InversSortat | 100 iteratii x 100 elemente: 0.000950 ms
+[ PERFORMANTA ] HeapSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.001470 ms
+[ PERFORMANTA ] HeapSort | Sortat | 100 iteratii x 100 elemente: 0.000670 ms
+[ PERFORMANTA ] HeapSort | Identic | 100 iteratii x 100 elemente: 0.000060 ms
+[ PERFORMANTA ] HeapSort | Aleatoriu | 100 iteratii x 1000 elemente: 0.040240 ms
+[ PERFORMANTA ] HeapSort | AproapeSortat | 100 iteratii x 1000 elemente: 0.033390 ms
+[ PERFORMANTA ] HeapSort | InversSortat | 100 iteratii x 1000 elemente: 0.026500 ms
+[ PERFORMANTA ] HeapSort | MulteDuplicate | 100 iteratii x 1000 elemente: 0.028910 ms
+[ PERFORMANTA ] HeapSort | Sortat | 100 iteratii x 1000 elemente: 0.027900 ms
+[ PERFORMANTA ] HeapSort | Identic | 100 iteratii x 1000 elemente: 0.003550 ms
+[ PERFORMANTA ] HeapSort | Aleatoriu | 100 iteratii x 10000 elemente: 0.557850 ms
+[ PERFORMANTA ] HeapSort | AproapeSortat | 100 iteratii x 10000 elemente: 0.396550 ms
+[ PERFORMANTA ] HeapSort | InversSortat | 100 iteratii x 10000 elemente: 0.418640 ms
+[ PERFORMANTA ] HeapSort | MulteDuplicate | 100 iteratii x 10000 elemente: 0.357590 ms
+[ PERFORMANTA ] HeapSort | Sortat | 100 iteratii x 10000 elemente: 0.406460 ms
+[ PERFORMANTA ] HeapSort | Identic | 100 iteratii x 10000 elemente: 0.038550 ms
+[ PERFORMANTA ] HeapSort | Aleatoriu | 100 iteratii x 100000 elemente: 6.969560 ms
+[ PERFORMANTA ] HeapSort | AproapeSortat | 100 iteratii x 100000 elemente: 4.446060 ms
+[ PERFORMANTA ] HeapSort | InversSortat | 100 iteratii x 100000 elemente: 4.507740 ms
+[ PERFORMANTA ] HeapSort | MulteDuplicate | 100 iteratii x 100000 elemente: 3.738980 ms
+[ PERFORMANTA ] HeapSort | Sortat | 100 iteratii x 100000 elemente: 4.526670 ms
+[ PERFORMANTA ] HeapSort | Identic | 100 iteratii x 100000 elemente: 0.322640 ms
+[ PERFORMANTA ] HeapSort | Aleatoriu | 100 iteratii x 1000000 elemente: 91.895280 ms
+[ PERFORMANTA ] HeapSort | AproapeSortat | 100 iteratii x 1000000 elemente: 46.755950 ms
+[ PERFORMANTA ] HeapSort | InversSortat | 100 iteratii x 1000000 elemente: 48.216690 ms
+[ PERFORMANTA ] HeapSort | MulteDuplicate | 100 iteratii x 1000000 elemente: 40.239260 ms
+[ PERFORMANTA ] HeapSort | Sortat | 100 iteratii x 1000000 elemente: 46.718030 ms
+[ PERFORMANTA ] HeapSort | Identic | 100 iteratii x 1000000 elemente: 3.075030 ms
+
+=== IntroSort ===
+[ PERFORMANTA ] IntroSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] IntroSort | AproapeSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] IntroSort | InversSortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] IntroSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] IntroSort | Sortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] IntroSort | Identic | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] IntroSort | Aleatoriu | 100 iteratii x 100 elemente: 0.001000 ms
+[ PERFORMANTA ] IntroSort | AproapeSortat | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] IntroSort | InversSortat | 100 iteratii x 100 elemente: 0.000010 ms
+[ PERFORMANTA ] IntroSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.000580 ms
+[ PERFORMANTA ] IntroSort | Sortat | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] IntroSort | Identic | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] IntroSort | Aleatoriu | 100 iteratii x 1000 elemente: 0.021620 ms
+[ PERFORMANTA ] IntroSort | AproapeSortat | 100 iteratii x 1000 elemente: 0.003590 ms
+[ PERFORMANTA ] IntroSort | InversSortat | 100 iteratii x 1000 elemente: 0.004440 ms
+[ PERFORMANTA ] IntroSort | MulteDuplicate | 100 iteratii x 1000 elemente: 0.005380 ms
+[ PERFORMANTA ] IntroSort | Sortat | 100 iteratii x 1000 elemente: 0.002970 ms
+[ PERFORMANTA ] IntroSort | Identic | 100 iteratii x 1000 elemente: 0.000000 ms
+[ PERFORMANTA ] IntroSort | Aleatoriu | 100 iteratii x 10000 elemente: 0.315790 ms
+[ PERFORMANTA ] IntroSort | AproapeSortat | 100 iteratii x 10000 elemente: 0.064380 ms
+[ PERFORMANTA ] IntroSort | InversSortat | 100 iteratii x 10000 elemente: 0.074050 ms
+[ PERFORMANTA ] IntroSort | MulteDuplicate | 100 iteratii x 10000 elemente: 0.053460 ms
+[ PERFORMANTA ] IntroSort | Sortat | 100 iteratii x 10000 elemente: 0.059940 ms
+[ PERFORMANTA ] IntroSort | Identic | 100 iteratii x 10000 elemente: 0.003660 ms
+[ PERFORMANTA ] IntroSort | Aleatoriu | 100 iteratii x 100000 elemente: 4.005560 ms
+[ PERFORMANTA ] IntroSort | AproapeSortat | 100 iteratii x 100000 elemente: 0.722240 ms
+[ PERFORMANTA ] IntroSort | InversSortat | 100 iteratii x 100000 elemente: 0.895760 ms
+[ PERFORMANTA ] IntroSort | MulteDuplicate | 100 iteratii x 100000 elemente: 0.578850 ms
+[ PERFORMANTA ] IntroSort | Sortat | 100 iteratii x 100000 elemente: 0.827550 ms
+[ PERFORMANTA ] IntroSort | Identic | 100 iteratii x 100000 elemente: 0.040270 ms
+[ PERFORMANTA ] IntroSort | Aleatoriu | 100 iteratii x 1000000 elemente: 38.778390 ms
+[ PERFORMANTA ] IntroSort | AproapeSortat | 100 iteratii x 1000000 elemente: 6.663550 ms
+[ PERFORMANTA ] IntroSort | InversSortat | 100 iteratii x 1000000 elemente: 8.250600 ms
+[ PERFORMANTA ] IntroSort | MulteDuplicate | 100 iteratii x 1000000 elemente: 5.423980 ms
+[ PERFORMANTA ] IntroSort | Sortat | 100 iteratii x 1000000 elemente: 7.298260 ms
+[ PERFORMANTA ] IntroSort | Identic | 100 iteratii x 1000000 elemente: 0.358660 ms
+
+=== CountingSort ===
+[ PERFORMANTA ] CountingSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000190 ms
+[ PERFORMANTA ] CountingSort | AproapeSortat | 100 iteratii x 10 elemente: 0.000370 ms
+[ PERFORMANTA ] CountingSort | InversSortat | 100 iteratii x 10 elemente: 0.000010 ms
+[ PERFORMANTA ] CountingSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] CountingSort | Sortat | 100 iteratii x 10 elemente: 0.000020 ms
+[ PERFORMANTA ] CountingSort | Identic | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] CountingSort | Aleatoriu | 100 iteratii x 100 elemente: 0.007260 ms
+[ PERFORMANTA ] CountingSort | AproapeSortat | 100 iteratii x 100 elemente: 0.004420 ms
+[ PERFORMANTA ] CountingSort | InversSortat | 100 iteratii x 100 elemente: 0.004500 ms
+[ PERFORMANTA ] CountingSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.001120 ms
+[ PERFORMANTA ] CountingSort | Sortat | 100 iteratii x 100 elemente: 0.005830 ms
+[ PERFORMANTA ] CountingSort | Identic | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] CountingSort | Aleatoriu | 100 iteratii x 1000 elemente: 0.092140 ms
+[ PERFORMANTA ] CountingSort | AproapeSortat | 100 iteratii x 1000 elemente: 0.069980 ms
+[ PERFORMANTA ] CountingSort | InversSortat | 100 iteratii x 1000 elemente: 0.059340 ms
+[ PERFORMANTA ] CountingSort | MulteDuplicate | 100 iteratii x 1000 elemente: 0.010330 ms
+[ PERFORMANTA ] CountingSort | Sortat | 100 iteratii x 1000 elemente: 0.055910 ms
+[ PERFORMANTA ] CountingSort | Identic | 100 iteratii x 1000 elemente: 0.001320 ms
+[ PERFORMANTA ] CountingSort | Aleatoriu | 100 iteratii x 10000 elemente: 1.242930 ms
+[ PERFORMANTA ] CountingSort | AproapeSortat | 100 iteratii x 10000 elemente: 0.639010 ms
+[ PERFORMANTA ] CountingSort | InversSortat | 100 iteratii x 10000 elemente: 0.665710 ms
+[ PERFORMANTA ] CountingSort | MulteDuplicate | 100 iteratii x 10000 elemente: 0.101800 ms
+[ PERFORMANTA ] CountingSort | Sortat | 100 iteratii x 10000 elemente: 0.614380 ms
+[ PERFORMANTA ] CountingSort | Identic | 100 iteratii x 10000 elemente: 0.013980 ms
+[ PERFORMANTA ] CountingSort | Aleatoriu | 100 iteratii x 100000 elemente: 9.200960 ms
+[ PERFORMANTA ] CountingSort | AproapeSortat | 100 iteratii x 100000 elemente: 3.452510 ms
+[ PERFORMANTA ] CountingSort | InversSortat | 100 iteratii x 100000 elemente: 3.169050 ms
+[ PERFORMANTA ] CountingSort | MulteDuplicate | 100 iteratii x 100000 elemente: 0.915710 ms
+[ PERFORMANTA ] CountingSort | Sortat | 100 iteratii x 100000 elemente: 3.395750 ms
+[ PERFORMANTA ] CountingSort | Identic | 100 iteratii x 100000 elemente: 0.236920 ms
+[ PERFORMANTA ] CountingSort | Aleatoriu | 100 iteratii x 1000000 elemente: 85.390530 ms
+[ PERFORMANTA ] CountingSort | AproapeSortat | 100 iteratii x 1000000 elemente: 24.137660 ms
+[ PERFORMANTA ] CountingSort | InversSortat | 100 iteratii x 1000000 elemente: 21.776840 ms
+[ PERFORMANTA ] CountingSort | MulteDuplicate | 100 iteratii x 1000000 elemente: 9.200000 ms
+[ PERFORMANTA ] CountingSort | Sortat | 100 iteratii x 1000000 elemente: 23.578560 ms
+[ PERFORMANTA ] CountingSort | Identic | 100 iteratii x 1000000 elemente: 1.836830 ms
+
+=== RadixSort ===
+[ PERFORMANTA ] RadixSort | Aleatoriu | 100 iteratii x 10 elemente: 0.000010 ms
+[ PERFORMANTA ] RadixSort | AproapeSortat | 100 iteratii x 10 elemente: 0.000100 ms
+[ PERFORMANTA ] RadixSort | InversSortat | 100 iteratii x 10 elemente: 0.000010 ms
+[ PERFORMANTA ] RadixSort | MulteDuplicate | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] RadixSort | Sortat | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] RadixSort | Identic | 100 iteratii x 10 elemente: 0.000000 ms
+[ PERFORMANTA ] RadixSort | Aleatoriu | 100 iteratii x 100 elemente: 0.002000 ms
+[ PERFORMANTA ] RadixSort | AproapeSortat | 100 iteratii x 100 elemente: 0.001950 ms
+[ PERFORMANTA ] RadixSort | InversSortat | 100 iteratii x 100 elemente: 0.001960 ms
+[ PERFORMANTA ] RadixSort | MulteDuplicate | 100 iteratii x 100 elemente: 0.000000 ms
+[ PERFORMANTA ] RadixSort | Sortat | 100 iteratii x 100 elemente: 0.001970 ms
+[ PERFORMANTA ] RadixSort | Identic | 100 iteratii x 100 elemente: 0.000630 ms
+[ PERFORMANTA ] RadixSort | Aleatoriu | 100 iteratii x 1000 elemente: 0.023760 ms
+[ PERFORMANTA ] RadixSort | AproapeSortat | 100 iteratii x 1000 elemente: 0.021390 ms
+[ PERFORMANTA ] RadixSort | InversSortat | 100 iteratii x 1000 elemente: 0.020820 ms
+[ PERFORMANTA ] RadixSort | MulteDuplicate | 100 iteratii x 1000 elemente: 0.003510 ms
+[ PERFORMANTA ] RadixSort | Sortat | 100 iteratii x 1000 elemente: 0.019510 ms
+[ PERFORMANTA ] RadixSort | Identic | 100 iteratii x 1000 elemente: 0.010080 ms
+[ PERFORMANTA ] RadixSort | Aleatoriu | 100 iteratii x 10000 elemente: 0.200440 ms
+[ PERFORMANTA ] RadixSort | AproapeSortat | 100 iteratii x 10000 elemente: 0.210250 ms
+[ PERFORMANTA ] RadixSort | InversSortat | 100 iteratii x 10000 elemente: 0.199890 ms
+[ PERFORMANTA ] RadixSort | MulteDuplicate | 100 iteratii x 10000 elemente: 0.043620 ms
+[ PERFORMANTA ] RadixSort | Sortat | 100 iteratii x 10000 elemente: 0.218040 ms
+[ PERFORMANTA ] RadixSort | Identic | 100 iteratii x 10000 elemente: 0.079840 ms
+[ PERFORMANTA ] RadixSort | Aleatoriu | 100 iteratii x 100000 elemente: 2.223470 ms
+[ PERFORMANTA ] RadixSort | AproapeSortat | 100 iteratii x 100000 elemente: 2.132540 ms
+[ PERFORMANTA ] RadixSort | InversSortat | 100 iteratii x 100000 elemente: 2.148030 ms
+[ PERFORMANTA ] RadixSort | MulteDuplicate | 100 iteratii x 100000 elemente: 0.427710 ms
+[ PERFORMANTA ] RadixSort | Sortat | 100 iteratii x 100000 elemente: 2.175580 ms
+[ PERFORMANTA ] RadixSort | Identic | 100 iteratii x 100000 elemente: 0.729360 ms
+[ PERFORMANTA ] RadixSort | Aleatoriu | 100 iteratii x 1000000 elemente: 24.767570 ms
+[ PERFORMANTA ] RadixSort | AproapeSortat | 100 iteratii x 1000000 elemente: 26.716930 ms
+[ PERFORMANTA ] RadixSort | InversSortat | 100 iteratii x 1000000 elemente: 26.265230 ms
+[ PERFORMANTA ] RadixSort | MulteDuplicate | 100 iteratii x 1000000 elemente: 4.953650 ms
+[ PERFORMANTA ] RadixSort | Sortat | 100 iteratii x 1000000 elemente: 26.265480 ms
+[ PERFORMANTA ] RadixSort | Identic | 100 iteratii x 1000000 elemente: 9.023860 ms
